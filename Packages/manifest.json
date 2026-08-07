@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "com.unity.xr.core-utils": "2.3.0",
+    "com.unity.collab-proxy": "2.4.3",
+    "com.unity.ide.rider": "3.0.31",
+    "com.unity.ide.visualstudio": "2.0.22",
+    "com.unity.ide.vscode": "1.2.5",
+    "com.unity.inputsystem": "1.7.0",
+    "com.unity.xr.interaction.toolkit": "2.0.0",
+    "com.unity.xr.management": "4.0.0",
+    "com.unity.modules.androidjni": "1.0.0",
+    "com.unity.modules.audio": "1.0.0",
+    "com.unity.modules.jsonserialize": "1.0.0",
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.ui": "1.0.0",
+    "com.unity.modules.unitywebrequest": "1.0.0",
+    "com.unity.modules.unitywebrequest.assetbundle": "1.0.0",
+    "com.unity.modules.unitywebrequest.audio": "1.0.0",
+    "com.unity.modules.unitywebrequest.texture": "1.0.0",
+    "com.unity.modules.unitywebrequest.unitytls": "1.0.0",
+    "com.unity.xr.picoxr": "file:com.unity.xr.picoxr"
+  }
+}
